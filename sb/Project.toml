@@ -1,0 +1,6 @@
+[deps]
+JunoIO = "8a14e1f0-3a2b-4c5e-9d70-1b8f51c9a001"
+Plots = "91a5bcdd-55d7-5caf-9e0b-520d859cae80"
+
+[sources]
+JunoIO = {path = "../JunoIO.jl"}

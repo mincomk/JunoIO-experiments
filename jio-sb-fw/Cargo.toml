@@ -1,0 +1,9 @@
+[package]
+name = "jio-sb-fw"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+jio = { version = "0.1.0", path = "../jio" }
+jio-fw = { version = "0.1.0", path = "../jio-fw" }
+tokio = { version = "1.52.3", features = ["rt-multi-thread", "macros", "time"] }
